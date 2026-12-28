@@ -1,0 +1,9 @@
+name: Idea or question
+description: What would make Briareus more useful to you?
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or question
+    validations:
+      required: true

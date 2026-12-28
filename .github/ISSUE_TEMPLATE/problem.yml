@@ -1,0 +1,15 @@
+name: Something is not working
+description: Tell us what happened. English, Japanese and Chinese are all fine.
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Please do not include license keys, email addresses or chat content.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Briareus version and macOS version
+      placeholder: 1.0.11, macOS 26
