@@ -16,7 +16,7 @@
 
 ## What do you want to do?
 
-| | |
+| You want to | With Briareus |
 |---|---|
 | **Use two Claude accounts at the same time** | Add an account, sign in once, and both windows stay open |
 | **Stop signing out of Claude to change account** | Click the other window. Nothing has to be switched |
@@ -44,7 +44,7 @@ At the end of the month, export a report. Each client gets a page to send with t
 
 Signing in to another account normally leaves you with an empty sidebar. Briareus brings the sessions over, keeps sub-sessions under their parents and groups in order, then checks each one and lists anything missing.
 
-A session belongs to one account at a time, so a copy left open somewhere cannot use quota on two accounts for the same work.
+With quota protection on, a session belongs to one account at a time, so a copy left open somewhere cannot use quota on two accounts for the same work.
 
 ## See what is using your Claude quota
 
