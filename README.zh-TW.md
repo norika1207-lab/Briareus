@@ -43,7 +43,7 @@
 
 <img src="images/shot-sessions.webp" alt="把 Claude Code Session 從一個 Claude 帳號搬到另一個帳號" width="100%">
 
-登入另一個帳號，側邊欄通常是空的。Briareus 把 Session 帶過去，子 Session 還在原本的上層底下，分組順序不變，搬完逐一檢查，少了什麼會列出來。
+登入另一個帳號，側邊欄通常是空的。Briareus 把 Session 帶過去，子 Session 還在原本的上層底下，分組順序不變，搬完逐一檢查，少了什麼會列出來。兩個帳號都看得到，原本那邊會標「已移走」。
 
 開啟額度保護後，同一個 Session 同一時間只屬於一個帳號，所以忘了關的那一份，不會讓兩個帳號為同一件事扣額度。
 
@@ -51,7 +51,7 @@
 
 <img src="images/shot-macs.webp" alt="兩台 Mac 之間同步 Claude Code Session：公司的 iMac 上有、這台還沒有的 Session" width="100%">
 
-公司做到一半，回家接著做。兩台用配對碼配對一次，之後只要兩邊都開著 Briareus，落後的 Session 每隔幾分鐘就會自動補上，其他的由你勾選要帶哪些過來。
+公司做到一半，回家接著做。兩台用配對碼配對一次，之後只要兩邊都開著 Briareus，落後的 Session 每隔幾分鐘就會自動補上，其他的由你勾選要帶哪些過來。帶過來之前會先檢查硬碟放不放得下，不夠會告訴你還差多少。
 
 同一個 Session 兩邊都有新內容時，兩份都會留著，不會互相蓋掉。資料直接在兩台之間加密傳送，不經過伺服器。
 

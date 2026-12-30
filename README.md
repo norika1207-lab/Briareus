@@ -43,7 +43,7 @@ At the end of the month, export a report. Each client gets a page to send with t
 
 <img src="images/shot-sessions.webp" alt="Move Claude Code sessions from one Claude account to another, with the accounts side by side" width="100%">
 
-Signing in to another account normally leaves you with an empty sidebar. Briareus brings the sessions over, keeps sub-sessions under their parents and groups in order, then checks each one and lists anything missing.
+Signing in to another account normally leaves you with an empty sidebar. Briareus brings the sessions over, keeps sub-sessions under their parents and groups in order, then checks each one and lists anything missing. They stay visible in both accounts, and the one you moved from is marked Moved.
 
 With quota protection on, a session belongs to one account at a time, so a copy left open somewhere cannot use quota on two accounts for the same work.
 
@@ -51,7 +51,7 @@ With quota protection on, a session belongs to one account at a time, so a copy 
 
 <img src="images/shot-macs.webp" alt="Sync Claude Code sessions between two Macs: sessions on the office iMac that this Mac does not have yet" width="100%">
 
-Start at the office, carry on at home. Pair the two Macs once with a code. After that, sessions that are only behind catch up every few minutes while Briareus is open on both, and you choose which of the others to bring over.
+Start at the office, carry on at home. Pair the two Macs once with a code. After that, sessions that are only behind catch up every few minutes while Briareus is open on both, and you choose which of the others to bring over. Before copying, Briareus checks that they fit on your disk, and tells you how much is missing if they do not.
 
 If both Macs added new work to the same session, Briareus keeps both copies and never overwrites either. Data goes straight from one Mac to the other, encrypted, with no server in between.
 

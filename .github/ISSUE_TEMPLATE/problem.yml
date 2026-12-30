@@ -12,4 +12,4 @@ body:
     id: version
     attributes:
       label: Briareus version and macOS version
-      placeholder: 1.1.0, macOS 26
+      placeholder: 1.2.0, macOS 26
