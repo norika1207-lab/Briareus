@@ -73,9 +73,9 @@ Type a name, press add, sign in. Google sign-in returns to the right account. Al
 |---|:---:|:---:|:---:|
 | Several accounts open at once | ✓ | ✓ | ✓ |
 | Tie a client's folders to an account | ✓ | | |
-| Move sessions between accounts | ✓ | | |
-| Sync sessions between two Macs | ✓ | | |
-| One session, one account at a time | ✓ | | |
+| Move sessions between accounts | ✓ | ✓ | |
+| Sync sessions between two Macs | ✓ | ✓ | |
+| One session, one account at a time | ✓ | ✓ | |
 | Usage per session | ✓ | | |
 
 ## Install
